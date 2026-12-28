@@ -56,9 +56,9 @@ At the bottom, the example define target dependencies, which specify that a `Dep
 
 Fake runner requires the .Net 10.0 SDK to be installed on the machine to run it. .Net 10.0 was chosen since it is the current LTS release of .Net
 
-> FAKE 5 doesn't have this requirement. You can use FAKE 5 runner without having .NET 6 SDK installed since it will default to NETSTANDARD2.0 assemblies. But we advice to see the options available to run your build script in [Different Ways to run FAKE](https://fake.build/guide/getting-started.html#Different-ways-to-run-FAKE)
+> FAKE 5 doesn't have this requirement. You can use FAKE 5 runner without having .NET SDK installed since it will default to NETSTANDARD2.0 assemblies. But we advice to see the options available to run your build script in [Different Ways to run FAKE](https://fake.build/guide/getting-started.html#Different-ways-to-run-FAKE)
 
-Fake modules has target frameworks of `net6` and `netstandard2.0`. Please [see this link](https://docs.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-2-0) which lists the supported .Net and .NET Framework versions by `netstandard2.0`
+Fake modules have target frameworks of `net10.0` and `netstandard2.0`. Please [see this link](https://docs.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-2-0) which lists the supported .Net and .NET Framework versions by `netstandard2.0`
 
 ## Installation
 
